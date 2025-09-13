@@ -1,0 +1,54 @@
+.toys{
+    margin-top: 9rem;
+    @include space-between();
+    margin-bottom: 12rem;
+    .box1{
+        // @include row(3rem);
+        padding: 4.8rem 9.3rem 4.8rem 25rem;
+        background-color: $yellow;
+        position: relative;
+        border-radius: 16px;
+        img{
+           position: absolute;
+           top: -55px;
+           left: 0;
+        }
+        .right{
+            @include col-start(1.6rem);
+            h2{
+                @include font(400, 2.8rem, 3.6rem, $white);
+            }
+            button{
+                @include button-white(0.8rem 2.4rem, $black, 1.3rem );
+                line-height: 2.4rem;
+            }
+        }
+    }
+
+                .box2 {
+                    // @include row(3rem);
+                    padding: 4.8rem 25rem 4.8rem 9.3rem;
+                    background-color: $pink;
+                    position: relative;
+                    border-radius: 16px;
+        
+                    img {
+                        position: absolute;
+                        top: -50px;
+                        right: 0;
+                    }
+        
+                    .left {
+                        @include col-end(1.6rem);
+        
+                        h2 {
+                            @include font(400, 2.8rem, 3.6rem, $white);
+                        }
+        
+                        button {
+                            @include button-white(0.8rem 2.4rem, $black, 1.3rem);
+                            line-height: 2.4rem;
+                        }
+                    }
+                }
+}

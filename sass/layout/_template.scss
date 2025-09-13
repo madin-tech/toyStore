@@ -1,0 +1,74 @@
+.template{
+    margin-top: 12rem;
+    .top{
+        @include col-cen(1.8rem);
+        margin-bottom: 9.5rem;
+        h6{
+        @include font(400, 1.3rem, 1.6rem, $green);
+        }
+       h2{
+        @include font(400, 3.1rem, 4rem, $black);
+       } 
+    }
+    .mid{
+       @include space-between-cen();
+       margin-bottom: 12rem;
+        .left{
+            @include col-start(2.5rem);
+            h3{
+            @include font(400, 3.1rem, 4rem, $black);
+            }
+      p{
+        @include font(400, 1.4rem, 2.4rem, $p-color);
+      }      
+     button{
+        @include button(1.2rem 2.8rem, $white, 1.4rem);
+        line-height: 2.4rem;
+     } 
+        }
+    }
+    .white-box{
+        background-color: $white;
+        border-radius: 16px;
+        padding: 4.7rem 4.6rem 5.5rem 4.8rem;
+        @include space-between-cen();
+       .left{
+        @include row(2.3rem);
+        .green{
+            padding: 1.8rem;
+            background-color: $green;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        h4{
+            @include font(400, 2.3rem, 3.2rem, $black);
+            span{
+                @include font(400, 2.3rem, 3.2rem, $black);
+                color: $green;
+            }
+        }
+       } 
+  .right{
+    @include row(1.6rem);
+    input{
+        width: 376px;
+        height: 47px;
+        padding: 0 1rem 0 1rem;
+        border: 2px solid $input-border;
+        border-radius: 24px;
+        background-color: transparent;
+        outline: none;
+    }
+    button{
+        border-radius: 24px;
+        border: none;
+       padding: 1.5rem 3.5rem;
+       background-color: $green;
+       p{
+        visibility: hidden;
+       }
+    }
+  }     
+    }
+}

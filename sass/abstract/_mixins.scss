@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+@mixin font($weight, $font, $height, $color) {
+    font-weight: $weight;
+    font-size: $font;
+    line-height: $height;
+    color: $color;
+    font-family: "Open Sans", sans-serif;
+}
+
+@mixin button($pad, $color, $font) {
+    border-radius: 24px;
+    padding: $pad;
+    color: $color;
+    background-color: $green;
+    border: none;
+}
+@mixin button-white($pad, $color, $font) {
+    border-radius: 24px;
+    padding: $pad;
+    color: $color;
+    background-color: $white;
+    border: none;
+}
+
+@mixin button-transparent($pad, $color, $font) {
+    border-radius: 10px;
+    padding: $pad;
+    color: $color;
+    background-color: transparent;
+    border: 2px solid $btn-border;
+}
+
+@mixin row-align-cen($gap) {
+    display: flex;
+    flex-direction: row;
+    gap: $gap;
+    align-items: center;
+}
+@mixin row-cen($gap) {
+    display: flex;
+    flex-direction: row;
+    gap: $gap;
+    align-items: center;
+    justify-content: center;
+}
+
+@mixin row($gap) {
+    display: flex;
+    flex-direction: row;
+    gap: $gap;
+
+}
+
+@mixin space-between {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+@mixin space-between-cen{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+@mixin space-evenly {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+@mixin space-around {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+@mixin col-start($gap) {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: start;
+    gap: $gap;
+}
+@mixin col-end($gap) {
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    justify-content: end;
+    gap: $gap;
+}
+@mixin col-cen($gap) {
+    display: flex;
+    flex-direction: column;
+    gap: $gap;
+    justify-content: center;
+    align-items: center;
+}
+@mixin col($gap) {
+    display: flex;
+    flex-direction: column;
+    gap: $gap;
+  
+}

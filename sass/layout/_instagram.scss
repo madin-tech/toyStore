@@ -1,0 +1,30 @@
+.instagram{
+    margin-top: 12rem;
+    margin-bottom: 12rem;
+ @include col(7.6rem);
+        .top {
+                @include col-cen(1.8rem);
+              
+        
+                h6 {
+                    @include font(400, 1.3rem, 1.6rem, $green);
+                }
+        
+                h2 {
+                    @include font(400, 3.1rem, 4rem, $black);
+                }
+            }
+    .mid{
+        margin-top: 0.9rem;
+        @include space-between();
+    }  
+.btn{
+    @include col-cen(0);
+    button {
+    
+            @include button(1.2rem 2.8rem, $white, 1.4rem);
+            line-height: 2.4rem;
+        }
+}
+
+}

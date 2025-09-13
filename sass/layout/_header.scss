@@ -1,0 +1,61 @@
+header{
+    .green{
+        background-color: $green;
+        .mid{
+            padding: 0.8rem 0 0.8rem 0;
+            @include space-between();
+         .left{
+            
+            @include row-align-cen(1.6rem);
+.together{
+    @include row-align-cen(0.6rem);
+    p{
+        @include font(400, 1rem, 1.6rem, $white);
+    }
+    a{
+        @include font(400, 1rem, 1.6rem, $white);
+        text-decoration: none;
+    }
+}
+         }  
+         .right{
+@include row-align-cen(1rem);
+         } 
+        }
+    }
+    .bottom{
+        @include space-between();
+        padding: 2rem;
+        .left{
+            @include row-align-cen(4rem);
+       nav{
+        ul{
+            @include row(0);
+            list-style-type: none;
+            li{
+                padding: 1.2rem 1.8rem;
+                @include font(400, 1.4rem, 2.4rem, $black);
+            }
+        }
+       }
+        }
+        .right{
+            @include row-align-cen(1rem);
+            h6{
+    @include font(400, 1.3rem, 2.4rem, $black);
+            }
+            .circle{
+                height: 20px;
+                width: 20px;
+                border-radius: 50%;
+                background-color: $green;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                h6{
+                    @include font(400, 1.2rem, 1.8rem, $white);
+                }
+            }
+        }
+    }
+}
